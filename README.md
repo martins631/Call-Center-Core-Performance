@@ -253,6 +253,9 @@ Performance differences suggest opportunities for targeted coaching
 ## Dashboard Image
 = <a href="https://github.com/martins631/Call-Center-Core-Performance/blob/main/Call%20Centre%20Core%20Performance%20IMG.png">Dashboard</a>
 
+<img width="1552" height="688" alt="Call Centre Core Performance IMG" src="https://github.com/user-attachments/assets/7fa5fa9c-44f8-446a-bd55-df3f85fca5e7" />
+
+
 ### 💰 Revenue Contribution by Customer & City
 
 High-value customers exist across all cities
