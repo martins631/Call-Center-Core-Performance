@@ -10,6 +10,14 @@ This project analyzes call centre operational performance and customer experienc
 
 The dataset is intentionally ambiguous, simulating a real-world scenario where analysts work with internal operational data without company branding. The analysis focuses on performance measurement, customer satisfaction, and revenue contribution, making the insights broadly applicable to any customer support or contact centre environment.
 
+## Dataset Used
+
+= <a href="https://github.com/martins631/Call-Center-Core-Performance/blob/main/Call%20Center%20Core%20Performance.xlsx">Dataset</a>
+
+## Dashboard Image
+
+= <a href="https://github.com/martins631/Call-Center-Core-Performance/blob/main/Call%20Centre%20Core%20Performance%20IMG.png">Dashboard</a>
+
 ## 🎯 Aim of the Project
 
 To evaluate call centre efficiency, customer satisfaction, and representative performance using call activity, duration, rating, and revenue data.
@@ -96,6 +104,10 @@ Joined customer demographic data to call records
 Aggregated metrics using pivot tables
 
 Applied conditional formatting for insight visibility
+
+## Dataset Used
+
+= <a href="https://github.com/martins631/Call-Center-Core-Performance/blob/main/Call%20Center%20Core%20Performance.xlsx">Dataset</a>
 
 ## 🛠 Tools & Techniques Used
 ### 🔧 Tools
@@ -225,7 +237,7 @@ Performance differences suggest opportunities for targeted coaching
 
 **📍 Call Distribution by City & Gender**
 
-**City	Female	Male	Total**
+**City /	Female /	Male /	Total**
 
 **Cleveland	326	63	389**
 
@@ -240,6 +252,10 @@ Performance differences suggest opportunities for targeted coaching
 **Columbus** has higher male customer interaction
 
 **Cincinnati** shows balanced gender engagement
+
+## Dashboard Image
+
+= <a href="https://github.com/martins631/Call-Center-Core-Performance/blob/main/Call%20Centre%20Core%20Performance%20IMG.png">Dashboard</a>
 
 ### 💰 Revenue Contribution by Customer & City
 
@@ -324,3 +340,9 @@ Business-focused insight generation
 Oluwole Damilola [Martins]
 
 Data Analyst | Data Visualization | Business Intelligence
+
+## Dataset Used
+= <a href="https://github.com/martins631/Call-Center-Core-Performance/blob/main/Call%20Center%20Core%20Performance.xlsx">Dataset</a>
+
+## Dashboard Image
+= <a href="https://github.com/martins631/Call-Center-Core-Performance/blob/main/Call%20Centre%20Core%20Performance%20IMG.png">Dashboard</a>
