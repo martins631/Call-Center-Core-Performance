@@ -11,11 +11,9 @@ This project analyzes call centre operational performance and customer experienc
 The dataset is intentionally ambiguous, simulating a real-world scenario where analysts work with internal operational data without company branding. The analysis focuses on performance measurement, customer satisfaction, and revenue contribution, making the insights broadly applicable to any customer support or contact centre environment.
 
 ## Dataset Used
-
 = <a href="https://github.com/martins631/Call-Center-Core-Performance/blob/main/Call%20Center%20Core%20Performance.xlsx">Dataset</a>
 
 ## Dashboard Image
-
 = <a href="https://github.com/martins631/Call-Center-Core-Performance/blob/main/Call%20Centre%20Core%20Performance%20IMG.png">Dashboard</a>
 
 ## 🎯 Aim of the Project
@@ -106,7 +104,6 @@ Aggregated metrics using pivot tables
 Applied conditional formatting for insight visibility
 
 ## Dataset Used
-
 = <a href="https://github.com/martins631/Call-Center-Core-Performance/blob/main/Call%20Center%20Core%20Performance.xlsx">Dataset</a>
 
 ## 🛠 Tools & Techniques Used
@@ -254,7 +251,6 @@ Performance differences suggest opportunities for targeted coaching
 **Cincinnati** shows balanced gender engagement
 
 ## Dashboard Image
-
 = <a href="https://github.com/martins631/Call-Center-Core-Performance/blob/main/Call%20Centre%20Core%20Performance%20IMG.png">Dashboard</a>
 
 ### 💰 Revenue Contribution by Customer & City
