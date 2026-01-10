@@ -1,4 +1,5 @@
 # 📞 Call Centre Core Performance & Customer Experience Analysis
+
 ## 📌 Project Title
 
 Call Centre Core Performance, Customer Behavior, and Representative Effectiveness Analysis
@@ -127,79 +128,114 @@ Data Analysis Process (DAP):
 Ask → Prepare → Process → Analyze → Visualize → Share
 
 ## 📊 Key Performance Metrics
+
 ### 📈 Overall Call Centre Performance
-Metric	Value
-Total Calls	1,000
-Total Revenue	$96,623
-Total Call Duration	89,850 minutes
-Average Satisfaction Rating	3.9 / 5
-5-Star Calls	307
+
+**Metric	Value**
+
+Total Calls	**1,000**
+
+Total Revenue	**$96,623**
+
+Total Call Duration	**89,850** minutes
+
+Average Satisfaction Rating	**3.9 / 5**
+
+5-Star Calls	**307**
+
 ### 📌 Selected Representative Snapshot (R04)
-Metric	Value
-Calls Handled	186
-Total Revenue	$16,651
-Average Rating	3.9
-5-Star Calls	62
+
+**Metric	Value**
+
+Calls Handled	**186**
+
+Total Revenue	**$16,651**
+
+Average Rating	**3.9**
+
+5-Star Calls	**62**
+
 ## 📅 Time-Based Analysis
+
 ### 📆 Monthly Call Distribution
 
-Highest activity months: March, April, May
+**Highest activity months**: March, April, May
 
-Lowest activity: November
+**Lowest activity**: November
 
 Call volume shows seasonal variation but remains consistent overall
 
 ### 📆 Day-of-Week Insights
-Day	Calls
-Saturday	34 (Highest)
-Friday	29
-Wednesday	29
-Thursday	18 (Lowest)
+
+**Day	Calls**
+
+Saturday	**34** (Highest)
+
+Friday	**29**
+
+Wednesday	**29**
+
+Thursday	**18** (Lowest)
 
 **📌 Insight:** Weekend demand is noticeably higher, indicating potential staffing optimization opportunities.
 
 ### 😊 Customer Satisfaction Analysis
+
 **⭐ Rating Distribution** (Selected Sample)
-Rating	Call Count
-5	62
-4	70
-3	41
-2	10
-1	3
+
+**Rating	Call Count**
+
+5	**62**
+4	**70**
+3	**41**
+2	**10**
+1	**3**
 
 **📌 Key Insight:**
-Over 70% of calls receive ratings of 4 or 5, indicating generally strong service quality.
+
+Over **70%** of calls receive ratings of 4 or 5, indicating generally strong service quality.
 
 ### 👨‍💼 Representative Performance Analysis
-Representative	Calls	Revenue
-R01	189	$18.4k
-R02	218	$20.6k
-R03	207	$20.9k
-R04	186	$16.7k
-R05	200	$20.1k
+
+**Representative	Calls	Revenue**
+
+**R01	189	$18.4k**
+
+**R02	218	$20.6k**
+
+**R03	207	$20.9k**
+
+**R04	186	$16.7k**
+
+**R05	200	$20.1k**
 
 **📌 Insights:**
 
-R03 and R02 generate the highest revenue
+**R03** and **R02** generate the highest revenue
 
-R04 handles fewer calls and contributes lower revenue
+**R04** handles fewer calls and contributes lower revenue
 
 Performance differences suggest opportunities for targeted coaching
 
 ### 🌍 City & Demographic Insights
+
 **📍 Call Distribution by City & Gender**
-City	Female	Male	Total
-Cleveland	326	63	389
-Columbus	129	206	335
-Cincinnati	144	132	276
+
+**City	Female	Male	Total**
+
+**Cleveland	326	63	389**
+
+**Columbus	129	206	335**
+
+**Cincinnati	144	132	276**
 
 **📌 Insights:**
 
-Cleveland has the highest call volume
+**Cleveland** has the highest call volume
 
-Columbus has higher male customer interaction
+**Columbus** has higher male customer interaction
 
-Cincinnati shows balanced gender engagement
+**Cincinnati** shows balanced gender engagement
 
 ### 💰 Revenue Contribution by Customer & City
 
@@ -210,11 +246,12 @@ Several customers generate revenue across multiple representatives
 Revenue is not concentrated on a single agent, indicating shared customer handling
 
 **📌 Business Insight:**
+
 Strong cross-agent interaction suggests good handoff processes but may also indicate repeat resolution attempts.
 
 ## 📊 Visualizations Included
 
-Call Volume Trends (Monthly & Weekly)
+Call Volume Trends (**Monthly & Weekly**)
 
 Satisfaction Rating Distribution
 
