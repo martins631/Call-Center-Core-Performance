@@ -183,12 +183,16 @@ Thursday	**18** (Lowest)
 
 **⭐ Rating Distribution** (Selected Sample)
 
-**Rating	Call Count**
+**Rating /	Call / Count**
 
 5	**62**
+
 4	**70**
+
 3	**41**
+
 2	**10**
+
 1	**3**
 
 **📌 Key Insight:**
@@ -197,7 +201,7 @@ Over **70%** of calls receive ratings of 4 or 5, indicating generally strong ser
 
 ### 👨‍💼 Representative Performance Analysis
 
-**Representative	Calls	Revenue**
+**Representative	/ Calls	/ Revenue**
 
 **R01	189	$18.4k**
 
